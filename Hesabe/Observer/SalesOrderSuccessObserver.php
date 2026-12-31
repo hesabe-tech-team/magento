@@ -195,7 +195,7 @@ class SalesOrderSuccessObserver implements ObserverInterface
 
                 $post_values = [
                     "merchantCode" => $MerchantCode,
-                    "amount" => number_format(round($order->getGrandTotal(), 3), 3),
+                    "amount" => number_format(round($order->getGrandTotal(), 3), 3, '.', ''),
                     "responseUrl" => $responseUrl,
                     "failureUrl" => $responseUrl,
                     "paymentType" => $paymentoption,
@@ -289,7 +289,7 @@ class SalesOrderSuccessObserver implements ObserverInterface
 
                 $post_values = [
                     "merchantCode" => $MerchantCode,
-                    "amount" => number_format(round($order->getGrandTotal(), 3), 3),
+                    "amount" => number_format(round($order->getGrandTotal(), 3), 3, '.', ''),
                     "responseUrl" => $responseUrl,
                     "failureUrl" => $responseUrl,
                     "paymentType" => $paymentoption,
